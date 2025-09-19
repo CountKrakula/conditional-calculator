@@ -30,9 +30,3 @@ multiplication
 ## 📝 License
 
 This project is released under the [MIT License](LICENSE).
-
----
-
-👉 This hits the right balance: clear, structured, professional, but not overkill for a beginner assignment.
-
-Want me to also generate the **LICENSE file** text (MIT) so your repo is 100% ready?
